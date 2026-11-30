@@ -7,33 +7,33 @@
       "logit_full": 0.7,
       "gbm": 0.0
     },
-    "val_logloss_ens": 0.9517268962674067,
-    "val_logloss_dc": 0.9564078546751474,
+    "val_logloss_ens": 0.9517268962665651,
+    "val_logloss_dc": 0.9564078546751487,
     "bet_model": "ens"
   },
   "anchor_weight_model": 0.0,
   "bankroll": {
     "anchored": {
-      "final": 0.8818644004213549,
-      "min": 0.8488973213715844,
-      "max_drawdown_pct": 0.15110267862841564
+      "final": 0.8818644000315805,
+      "min": 0.8488973215050094,
+      "max_drawdown_pct": 0.1511026784949906
     },
     "raw_model": {
-      "final": 0.1067331705359348,
-      "min": 0.1067331705359348,
-      "max_drawdown_pct": 0.8963719646128091
+      "final": 0.10673317066794802,
+      "min": 0.10673317066794802,
+      "max_drawdown_pct": 0.8963719644599796
     },
     "market_residual": {
-      "final": 0.9819799164511608,
-      "min": 0.9289271380520967,
-      "max_drawdown_pct": 0.07616239320171525
+      "final": 0.9819799164231036,
+      "min": 0.9289271380435646,
+      "max_drawdown_pct": 0.07616239321065899
     }
   },
   "n_test_matches": 14122,
   "config_hash": "27f5763cb39d",
   "model_version": "0.1.0",
   "data_manifest": {
-    "retrieved_at": "2026-11-23T16:29:22+00:00",
+    "retrieved_at": "2026-11-30T17:26:31+00:00",
     "sources": {
       "clubelo": {
         "path": "/home/runner/work/soccer-edge/soccer-edge/data/raw/cfmd/data/EloRatings.csv",

@@ -37,7 +37,7 @@
       "model_mean_p": 0.4794414456459776,
       "logloss_model": 0.6838492630150388,
       "logloss_base_rate": 0.6964649334709562,
-      "brier_model": 0.2453296639805956,
+      "brier_model": 0.24532966398059564,
       "brier_base_rate": 0.2516553101967745
     },
     {
@@ -55,7 +55,7 @@
       "n": 7044,
       "observed_over": 0.27356615559341285,
       "model_mean_p": 0.28804647099599145,
-      "logloss_model": 0.577604261400473,
+      "logloss_model": 0.5776042614004732,
       "logloss_base_rate": 0.5901161860395752,
       "brier_model": 0.19508185843088896,
       "brier_base_rate": 0.2001266192013155
