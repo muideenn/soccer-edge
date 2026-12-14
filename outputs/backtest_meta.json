@@ -19,9 +19,9 @@
       "max_drawdown_pct": 0.15110267862841564
     },
     "raw_model": {
-      "final": 0.1067331705359348,
-      "min": 0.1067331705359348,
-      "max_drawdown_pct": 0.8963719646128091
+      "final": 0.10673317053593515,
+      "min": 0.10673317053593515,
+      "max_drawdown_pct": 0.8963719646128088
     },
     "market_residual": {
       "final": 0.9819799164511608,
@@ -33,7 +33,7 @@
   "config_hash": "27f5763cb39d",
   "model_version": "0.1.0",
   "data_manifest": {
-    "retrieved_at": "2026-12-07T17:33:05+00:00",
+    "retrieved_at": "2026-12-14T23:26:38+00:00",
     "sources": {
       "clubelo": {
         "path": "/home/runner/work/soccer-edge/soccer-edge/data/raw/cfmd/data/EloRatings.csv",
